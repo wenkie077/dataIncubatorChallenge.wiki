@@ -1,1 +1,1 @@
-![It seems weird that more people involved are injured when crashes happen on dry roads](https://user-images.githubusercontent.com/49575680/68174771-1ddb8080-ff4d-11e9-9de6-9602c0eda245.png)
+![](https://user-images.githubusercontent.com/49575680/68174836-58451d80-ff4d-11e9-9155-a64414098db4.png)
